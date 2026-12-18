@@ -1,8 +1,12 @@
 # Ember & Tide
 
-A lantern-duel card game for the make.fun "Make the best card game" bounty
-(best-card-game-20261218-0000), built in an AI coding-agent session after
-the competition opened.
+![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/wlymin/ember-and-tide-card-game/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/wlymin/ember-and-tide-card-game/reward.svg)
+
+A lantern-duel card game for the make.fun
+["Make the best card game"](https://make.fun/bounty/best-card-game-20261218-0000)
+bounty, built in an AI coding-agent session after the competition opened.
 
 You are the Tidecaller; across the table sits the Lantern Keeper. Spend
 mana, field creatures of four elements, and bring the Keeper from 30 ♥
