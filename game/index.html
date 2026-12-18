@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Tide — a lantern-duel card game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">▲</span> EMBER <span class="brand-amp">&amp;</span> TIDE</div>
+    <div id="round-label">Round 1</div>
+    <div id="score-label">You 30 ♥ &nbsp;·&nbsp; Keeper 30 ♥</div>
+    <button id="sound-btn" type="button" title="Toggle sound (M)">♪ Sound on</button>
+  </header>
+
+  <main id="table">
+    <section id="keeper-side" class="side">
+      <div class="hero" id="keeper-hero">
+        <div class="hero-face keeper-face">◉</div>
+        <div class="hero-meta">
+          <div class="hero-name">The Lantern Keeper</div>
+          <div class="hp-bar"><div class="hp-fill keeper-fill" id="keeper-hp-fill"></div><span id="keeper-hp">30 ♥</span></div>
+          <div class="hero-sub" id="keeper-sub">Mana 3 · Deck 19</div>
+        </div>
+        <div class="intent" id="keeper-intent">Intent: watching your hand…</div>
+      </div>
+      <div id="keeper-hand" class="hand hand-back" aria-label="Keeper hand"></div>
+      <div id="keeper-board" class="board" aria-label="Keeper board"></div>
+    </section>
+
+    <section id="midline">
+      <div id="advantage-wheel" title="Element advantage: each element deals +2 damage to the next">
+        <span class="el ember">▲ Ember</span> beats <span class="el grove">◆ Grove</span> beats
+        <span class="el storm">★ Storm</span> beats <span class="el tide">● Tide</span> beats
+        <span class="el ember">▲ Ember</span> <em>(+2 damage)</em>
+      </div>
+      <div id="banner" role="status">Your move — play a card, then attack.</div>
+      <button id="end-turn" type="button">End turn ⏎</button>
+    </section>
+
+    <section id="player-side" class="side">
+      <div id="player-board" class="board" aria-label="Your board"></div>
+      <div class="hero" id="player-hero">
+        <div class="hero-face player-face">◎</div>
+        <div class="hero-meta">
+          <div class="hero-name">You, the Tidecaller</div>
+          <div class="hp-bar"><div class="hp-fill player-fill" id="player-hp-fill"></div><span id="player-hp">30 ♥</span></div>
+          <div class="hero-sub" id="player-sub">Mana 3/3 · Deck 19</div>
+        </div>
+        <div class="mana-pips" id="mana-pips" aria-label="Your mana"></div>
+      </div>
+      <div id="player-hand" class="hand" aria-label="Your hand"></div>
+    </section>
+
+    <aside id="log-panel">
+      <h2>Duel log</h2>
+      <ol id="log"></ol>
+      <p class="keys">Keys: <b>1–6</b> play card · click a ready ally, then a target · <b>E</b> end turn · <b>M</b> sound</p>
+    </aside>
+  </main>
+
+  <div id="overlay">
+    <div id="overlay-card">
+      <div id="overlay-art">▲ ● ◆ ★</div>
+      <h1 id="overlay-title">EMBER &amp; TIDE</h1>
+      <p id="overlay-text">A lantern-duel card game. Spend mana, field creatures of four elements,
+        and read the Keeper's intent. Element advantage deals <b>+2 damage</b>:
+        Ember beats Grove, Grove beats Storm, Storm beats Tide, Tide beats Ember.
+        Bring the Keeper from 30 ♥ to 0 before your own lantern goes out.</p>
+      <div id="overlay-cards"></div>
+      <button id="overlay-btn" type="button">Light the lantern — play</button>
+      <p class="overlay-keys">Mouse or keys 1–6 · E ends your turn · Guard creatures must be attacked first · Swift creatures attack at once</p>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
